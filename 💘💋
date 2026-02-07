@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Rose Day My Jaan</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400&display=swap');
+
+        body {
+            background-color: #fff0f3;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+            color: #4a4a4a;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            max-width: 400px;
+            width: 90%;
+            border: 1px solid #ffccd5;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            color: #d63384;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .cat-gif {
+            width: 150px;
+            margin: 20px 0;
+        }
+
+        .message {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .shair {
+            font-style: italic;
+            color: #8c2f39;
+            background: #fff5f6;
+            padding: 15px;
+            border-left: 4px solid #d63384;
+            border-radius: 5px;
+            line-height: 1.8;
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #d63384;
+        }
+        
+        .floating-rose {
+            position: fixed;
+            font-size: 20px;
+            user-select: none;
+            pointer-events: none;
+            animation: float 5s linear infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Happy Rose Day, Meri Jaan!</h1>
+        
+        <img src="https://media.tenor.com/7S8X9C1K6v8AAAAi/cute-cat.gif" alt="Cute Cat with Rose" class="cat-gif">
+
+        <div class="message">
+            Meri jaan, aap meri zindagi ka wo phool ho jisko hamesha mein apne saath mehakta hua dekhna chahta hun. <br><br>
+            Allah se dua hai ke hum ek doosray ke liye akhri saans tak rahein or mehakty rahein apki khusbu se.
+        </div>
+
+        <div class="shair">
+            Gulaab sirf phool nahi, ehsaas hota hai,<br>
+            Kuch rishton ka rang bhi khaas hota hai.<br>
+            Tum jo mile to samjha mohabbat ka matlab,<br>
+            Warna ishq bhi aksar be-aas hota hai.
+        </div>
+
+        <div class="footer">
+            I love you so much meri jaan! ❤️
+        </div>
+    </div>
+
+    <script>
+        function createRose() {
+            const rose = document.createElement('div');
+            rose.classList.add('floating-rose');
+            rose.innerHTML = '🌹';
+            rose.style.left = Math.random() * 100 + 'vw';
+            rose.style.animationDuration = Math.random() * 2 + 3 + 's';
+            document.body.appendChild(rose);
+            setTimeout(() => { rose.remove(); }, 5000);
+        }
+        setInterval(createRose, 300);
+    </script>
+</body>
+</html>
